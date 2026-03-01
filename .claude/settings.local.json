@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc:*)",
+      "Bash(head:*)",
+      "Bash(dir \"c:\\\\Program Files \\(x86\\)\\\\MTA San Andreas 1.6\\\\server\\\\mods\\\\deathmatch\\\\resources\\\\fate\" /s /b)",
+      "Bash(find:*)",
+      "Bash(ls:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

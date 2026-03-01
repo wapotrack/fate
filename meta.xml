@@ -1,0 +1,212 @@
+<meta>
+    <info name='Fate gamemode' author='brunoog' version='1.0.0' />
+
+    <script src='src/SHConfig.lua' type='shared' /> 
+
+    <script src='src/Server/Main.lua'           /> 
+    <script src='src/Server/Warzone.lua'         />
+    <script src='src/Server/MapManager.lua'     />
+    <script src='src/Server/PlayersManager.lua' />
+    <script src='src/Server/ModesManager.lua'   />
+    <script src='src/Server/Commands.lua'   />
+
+    <script src='src/Client/Utils.lua' type='client' cache='false' />
+
+    <script src='src/Client/Main.lua' type='client' cache = 'false' />
+    
+    <script src='src/Client/UIComponents/Countdown.lua' type='client' cache='false' />
+    
+
+    <script src='src/Client/UIComponents/TopRound.lua' type='client' cache='false' />
+    <script src='src/Client/UIComponents/CameraState.lua' type='client' cache='false' />
+    <script src='src/Client/UIComponents/TeamSelector.lua' type='client' cache='false' />
+    <script src='src/Client/UIComponents/WorldSelector.lua' type='client' cache='false' />
+
+
+    <script src='src/Client/ColPoly.lua' type='client' cache='false' />
+    <script src='src/Client/PlayerManager.lua' type='client' cache='false' />
+    <script src='src/Client/WorldManager.lua' type='client' cache='false' />
+    <script src='src/Client/ModesManager.lua' type='client' cache='false' />
+    <script src='src/Client/ClientConfig.lua' type='client' cache = 'false' />
+    <script src='src/Client/UserGameInterface.lua' type='client' cache='false' />
+    <script src='src/Client/UIComponents/Scoreboard.lua' type='client' cache='false' />
+    <script src='src/Client/UIComponents/PauseOverlay.lua' type='client' cache='false' />
+
+    <script src='src/Client/UIComponents/WeaponSelector.lua' type='client' cache='false' />
+
+    <script src='src/Server/MapCreator.lua'     />
+
+    <script src='src/Server/Modes/Arena.lua'    />
+    <script src='src/Server/Modes/Arena_Client.lua' type='client' cache='false' />
+    <script src='src/Server/Modes/Battleground.lua'    />
+    <script src='src/Server/Modes/Battleground_Client.lua' type='client' cache='false' />
+
+    <script src='src/Server/Modes/Deathmatch.lua'    />
+    <script src='src/Server/Modes/Deathmatch_Client.lua' type='client' cache='false' />
+<!-- 
+    <script src='src/PathDrive/pathdriver_shared.lua' type='shared' />
+    <script src='src/PathDrive/pathdriver_server.lua' />
+    <script src='src/PathDrive/pathdriver_client.lua' type='client' cache='false' /> -->
+
+    <!-- <script src='src/Server/Modes/Protection.lua'    />
+    <script src='src/Server/Modes/Protection_Client.lua' type='client' cache='false' /> -->
+
+
+    <script src='src/DamageSync/SHWeapons.lua' type='shared' />
+    <script src='src/DamageSync/SDAmageSync.lua' />
+    <script src='src/DamageSync/SMines.lua' />
+    <script src='src/DamageSync/CDamageSync.lua' type='client' cache='false' />
+    <script src='src/DamageSync/CMines.lua' type='client' cache='false' />
+
+    <script src='src/Server/Worlds.lua'         />
+    <script src='src/Server/WarzoneWorlds.lua'         />
+    <script src='src/Server/WorldsHandler.lua'         />
+    <script src='src/Server/MatchManager.lua'         />
+    <script src='src/Server/FreeroamWorld.lua'        />
+
+
+    <file src = 'shaders/line.fx'/>
+    <file src = 'shaders/scoreboard.fx'/>
+    
+
+    <file src = 'assets/images/truck.png'/>
+
+
+    <file src = 'assets/images/count_go.png'/>
+    <file src = 'assets/images/count_1.png'/>
+    <file src = 'assets/images/count_2.png'/>
+    <file src = 'assets/images/count_3.png'/>
+
+    <file src = 'assets/fonts/Font-Light.ttf'/>
+    <file src = 'assets/fonts/Font-Regular.ttf'/>
+    <file src = 'assets/fonts/Font-Medium.ttf'/>
+    <file src = 'assets/fonts/Font-SemiBold.ttf'/>
+    <file src = 'assets/fonts/Font-Bold.ttf'/>
+    <file src = 'assets/fonts/Font-ExtraBold.ttf'/>
+    <file src = 'assets/fonts/Font-Cursiva.ttf'/>
+    <file src = 'assets/fonts/futura.ttf'/>
+    <file src = 'assets/fonts/DejaVuSans.ttf'/>
+    <file src = 'assets/fonts/HWYGOTH.ttf'/>
+
+
+
+    <file src='assets/images/color_pixel.png' /> 
+    <file src='assets/images/car.png' /> 
+    <file src='assets/images/truck.png' /> 
+    <file src='assets/images/health.png' /> 
+    <file src='assets/images/frag.png' /> 
+    <file src='assets/images/save.png' /> 
+    
+    <file src='assets/images/logo.png' /> 
+    
+    
+    <file src="assets/images/ui/aim_m4.png"/>
+    <file src="assets/images/ui/automatic.svg"/>
+    <file src="assets/images/ui/bg.png"/>
+    <file src="assets/images/ui/blip.png"/>
+    <file src="assets/images/ui/bomb.svg"/>
+    <file src="assets/images/ui/bombblip.png"/>
+    <file src="assets/images/ui/counter-terrorists.png"/>
+    <file src="assets/images/ui/dead.png"/>
+    <file src="assets/images/ui/discord.svg"/>
+    <file src="assets/images/ui/headshot.svg"/>
+    <file src="assets/images/ui/microon.png"/>
+    <file src="assets/images/ui/mouse_click.svg"/>
+    <file src="assets/images/ui/radar.png"/>
+    <file src="assets/images/ui/terrorists.png"/>
+    <file src="assets/images/ui/trophy.svg"/>
+    <file src="assets/images/ui/clock.png" />
+    <file src="assets/images/ui/star.png" />
+    <file src="assets/images/ui/side1.png"/>
+    <file src="assets/images/ui/side2.png"/>
+    <file src="assets/images/ui/key_arrow_l.png"/>
+    <file src="assets/images/ui/key_arrow_r.png"/>
+    <file src="assets/images/ui/alldie.png"/>
+    
+
+
+
+	<file src="assets/images/hud/ak47.png"/>
+	<file src="assets/images/hud/bat.png"/>
+	<file src="assets/images/hud/brassknuckle.png"/>
+	<file src="assets/images/hud/camera.png"/>
+	<file src="assets/images/hud/cane.png"/>
+	<file src="assets/images/hud/colt45.png"/>
+	<file src="assets/images/hud/deagle.png"/>
+	<file src="assets/images/hud/detonator.png"/>
+	<file src="assets/images/hud/dildo1.png"/>
+	<file src="assets/images/hud/dildo2.png"/>
+	<file src="assets/images/hud/fireextinguisher.png"/>
+	<file src="assets/images/hud/fist.png"/>
+	<file src="assets/images/hud/flame.png"/>
+	<file src="assets/images/hud/flower.png"/>
+	<file src="assets/images/hud/golfclub.png"/>
+	<file src="assets/images/hud/grenade.png"/>
+	<file src="assets/images/hud/heatseek.png"/>
+	<file src="assets/images/hud/infrared.png"/>
+	<file src="assets/images/hud/katana.png"/>
+	<file src="assets/images/hud/knife.png"/>
+	<file src="assets/images/hud/m4.png"/>
+	<file src="assets/images/hud/minigun.png"/>
+	<file src="assets/images/hud/molotov.png"/>
+	<file src="assets/images/hud/mp5.png"/>
+	<file src="assets/images/hud/nightstick.png"/>
+	<file src="assets/images/hud/nightvision.png"/>
+	<file src="assets/images/hud/parachute.png"/>
+	<file src="assets/images/hud/poolstick.png"/>
+	<file src="assets/images/hud/rifle.png"/>
+	<file src="assets/images/hud/rpg.png"/>
+	<file src="assets/images/hud/satchel.png"/>
+	<file src="assets/images/hud/saw.png"/>
+	<file src="assets/images/hud/sawnoff.png"/>
+	<file src="assets/images/hud/shotgun.png"/>
+	<file src="assets/images/hud/shovel.png"/>
+	<file src="assets/images/hud/silenced.png"/>
+	<file src="assets/images/hud/sniper.png"/>
+	<file src="assets/images/hud/spas12.png"/>
+	<file src="assets/images/hud/spraycan.png"/>
+	<file src="assets/images/hud/teargas.png"/>
+	<file src="assets/images/hud/tec9.png"/>
+	<file src="assets/images/hud/uzi.png"/>
+	<file src="assets/images/hud/vibe1.png"/>
+	<file src="assets/images/hud/vibe2.png"/>
+
+
+
+    <file src="assets/images/weaponsicon/ak47.png"/>
+    <file src="assets/images/weaponsicon/armor.png"/>
+    <file src="assets/images/weaponsicon/bomb.png"/>
+    <file src="assets/images/weaponsicon/deagle.png"/>
+    <file src="assets/images/weaponsicon/defusekit.png"/>
+    <file src="assets/images/weaponsicon/dpistol.png"/>
+    <file src="assets/images/weaponsicon/fire_ex.png"/>
+    <file src="assets/images/weaponsicon/fist.png"/>
+    <file src="assets/images/weaponsicon/flashbang.png"/>
+    <file src="assets/images/weaponsicon/grenade.png"/>
+    <file src="assets/images/weaponsicon/harmor.png"/>
+    <file src="assets/images/weaponsicon/m4.png"/>
+    <file src="assets/images/weaponsicon/microuzi.png"/>
+    <file src="assets/images/weaponsicon/minigun.png"/>
+    <file src="assets/images/weaponsicon/molotov.png"/>
+    <file src="assets/images/weaponsicon/mp5.png"/>
+    <file src="assets/images/weaponsicon/pistol.png"/>
+    <file src="assets/images/weaponsicon/rifle.png"/>
+    <file src="assets/images/weaponsicon/rocket.png"/>
+    <file src="assets/images/weaponsicon/sawedoff.png"/>
+    <file src="assets/images/weaponsicon/shotgun.png"/>
+    <file src="assets/images/weaponsicon/silenced.png"/>
+    <file src="assets/images/weaponsicon/smoke.png"/>
+    <file src="assets/images/weaponsicon/sniper.png"/>
+    <file src="assets/images/weaponsicon/spas12.png"/>
+    <file src="assets/images/weaponsicon/teargas.png"/>
+    <file src="assets/images/weaponsicon/tec9.png"/>
+
+    <min_mta_version client="1.6.0-9.22824"/>
+    
+
+
+
+    <export  function='isPlayerOnFate' type='server'/>
+    <export  function='removePlayerFromFate' type='server' />  
+    <oop>true</oop>
+</meta>
